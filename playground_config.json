@@ -1,0 +1,83 @@
+{
+  "schema": [
+    {
+      "name": "startingHints",
+      "type": "number",
+      "label": "Starting Hints",
+      "default": 5,
+      "min": 1,
+      "max": 15,
+      "step": 1
+    },
+    {
+      "name": "twoStarMaxMistakes",
+      "type": "number",
+      "label": "Two-Star Max Mistakes",
+      "default": 2,
+      "min": 1,
+      "max": 5,
+      "step": 1
+    },
+    {
+      "name": "clueClarityDefault",
+      "type": "boolean",
+      "label": "High Trace Glow",
+      "default": false
+    },
+    {
+      "name": "scorePerArrow",
+      "type": "number",
+      "label": "Score Per Arrow",
+      "default": 100,
+      "min": 50,
+      "max": 500,
+      "step": 25
+    },
+    {
+      "name": "flawlessBonus",
+      "type": "number",
+      "label": "Flawless Level Bonus",
+      "default": 250,
+      "min": 50,
+      "max": 1000,
+      "step": 50
+    },
+    {
+      "name": "exitAnimDurationSec",
+      "type": "number",
+      "label": "Arrow Exit Duration (s)",
+      "default": 0.48,
+      "min": 0.2,
+      "max": 1.0,
+      "step": 0.04
+    },
+    {
+      "name": "defaultMusicVolume",
+      "type": "number",
+      "label": "Default Music Volume",
+      "default": 0.22,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    {
+      "name": "defaultSfxVolume",
+      "type": "number",
+      "label": "Default SFX Volume",
+      "default": 0.55,
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    }
+  ],
+  "values": {
+    "startingHints": 5,
+    "twoStarMaxMistakes": 2,
+    "clueClarityDefault": false,
+    "scorePerArrow": 100,
+    "flawlessBonus": 250,
+    "exitAnimDurationSec": 0.34,
+    "defaultMusicVolume": 0.22,
+    "defaultSfxVolume": 0.55
+  }
+}
